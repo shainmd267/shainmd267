@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there, I'm Shain! 👋
 
-<!--
-**shainmd267/shainmd267** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring app and web developer passionate about building useful tools, calculators, and fun mobile games.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 My Projects
+
+* **🎮 2048 Bengali (Emerald Green Edition)**
+  A classic 2048 puzzle game redesigned with a clean Emerald Green theme, multi-language support, dark mode, and undo features.
+  * **Play Live:** [https://shainmd267.github.io/2048-apk/](https://shainmd267.github.io/2048-apk/)
+  * **Source Code:** [2048-apk Repository](https://github.com/shainmd267/2048-apk)
+
+* **🧮 Jomi-Calculator**
+  An Android utility app built to make land measurement calculations simple and accurate.
+
+---
+
+### 🛠️ Tools & Technologies
+* **Web:** HTML, CSS, JavaScript
+* **Mobile & Build Tools:** Android APK, Termux
+* **Version Control & Hosting:** Git, GitHub, GitHub Pages
+
+---
+
+### 📫 Connect with me
+* GitHub: [@shainmd267](https://github.com/shainmd267)
